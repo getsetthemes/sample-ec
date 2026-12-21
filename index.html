@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>Sample EC (Dummy)</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background:#f4f1ec; font-family: sans-serif; color:#3c3833; }
+  .page { width:1200px; margin:0 auto; background:#fffdf9; }
+  .img { background:#c8c8c8; display:flex; align-items:center; justify-content:center; color:#9a9a9a; font-size:13px; letter-spacing:.2em; }
+  .bar { background:#2f2b26; color:#fff; text-align:center; padding:10px; font-size:12px; letter-spacing:.18em; }
+  header { display:flex; justify-content:space-between; align-items:center; padding:24px 54px; border-bottom:1px solid #e8e2d8; }
+  header b { font-family:Georgia,serif; font-size:27px; letter-spacing:.14em; }
+  header nav { display:flex; gap:34px; font-size:13.5px; }
+  .cart { border:1.5px solid #2f2b26; border-radius:99px; padding:9px 22px; font-size:13px; }
+  .hero { display:flex; }
+  .hero .txt { width:46%; padding:86px 30px 70px 84px; }
+  .hero small { color:#b08a4f; letter-spacing:.28em; font-size:12px; }
+  .hero h1 { font-family:Georgia,serif; font-size:50px; font-weight:normal; line-height:1.25; margin:20px 0 22px; }
+  .hero p { font-size:14.5px; line-height:1.95; color:#6d675e; margin-bottom:34px; }
+  .btn { display:inline-block; background:#2f2b26; color:#fff; padding:16px 46px; border-radius:99px; font-size:13px; letter-spacing:.16em; }
+  .hero .img { width:54%; min-height:560px; }
+  .cats { display:flex; gap:14px; padding:44px 54px 6px; }
+  .cat { flex:1; text-align:center; }
+  .cat .img { height:150px; border-radius:14px; margin-bottom:13px; }
+  .cat span { font-size:13.5px; }
+  .sec { padding:64px 54px 20px; }
+  .sec h2 { font-family:Georgia,serif; font-size:33px; font-weight:normal; text-align:center; }
+  .sec .sub { text-align:center; color:#8b8478; font-size:13px; margin:12px 0 42px; }
+  .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:24px; }
+  .item .img { height:270px; border-radius:14px; position:relative; }
+  .badge { position:absolute; top:14px; left:14px; background:#b08a4f; color:#fff; font-size:11px; letter-spacing:.12em; padding:5px 12px; border-radius:99px; }
+  .item h3 { font-size:15px; font-weight:normal; margin:16px 0 7px; }
+  .price { font-size:16px; } .price s { color:#a39a8c; font-size:13px; margin-left:8px; }
+  .stars { color:#d9a84e; font-size:13px; margin-top:7px; letter-spacing:.15em; }
+  .add { margin-top:14px; border:1.5px solid #2f2b26; border-radius:99px; text-align:center; padding:11px; font-size:12.5px; letter-spacing:.14em; }
+  .banner { margin:70px 54px 80px; background:#ece4d6; border-radius:20px; display:flex; overflow:hidden; }
+  .banner .img { width:48%; min-height:330px; }
+  .banner .txt { padding:64px 60px; }
+  .banner h2 { font-family:Georgia,serif; font-size:34px; font-weight:normal; line-height:1.35; margin-bottom:18px; }
+  .banner p { font-size:14px; line-height:1.9; color:#6d675e; margin-bottom:28px; }
+  footer { background:#2f2b26; color:#cfc8bc; padding:52px 54px; display:flex; justify-content:space-between; font-size:13px; line-height:2.1; }
+  footer b { color:#fff; font-family:Georgia,serif; font-size:20px; letter-spacing:.12em; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="bar">DUMMY TEXT DUMMY TEXT</div>
+  <header><b>Dummy Text</b><nav><span>Dummy</span><span>Dummy</span><span>Dummy</span><span>Dummy</span></nav><div class="cart">Dummy Text（0）</div></header>
+  <section class="hero">
+    <div class="txt"><small>DUMMY TEXT</small><h1>Dummy Text<br>Dummy Text</h1>
+      <p>Dummy Text Dummy Text Dummy Text Dummy Text Dummy Text Dummy Text Dummy Text.</p>
+      <span class="btn">DUMMY TEXT</span></div>
+    <div class="img">Dummy Image</div>
+  </section>
+  <section class="cats">
+    <div class="cat"><div class="img">Dummy Image</div><span>Dummy Text</span></div>
+    <div class="cat"><div class="img">Dummy Image</div><span>Dummy Text</span></div>
+    <div class="cat"><div class="img">Dummy Image</div><span>Dummy Text</span></div>
+    <div class="cat"><div class="img">Dummy Image</div><span>Dummy Text</span></div>
+  </section>
+  <section class="sec">
+    <h2>Dummy Text</h2><div class="sub">Dummy Text Dummy Text</div>
+    <div class="grid">
+      <div class="item"><div class="img"><span class="badge">DUMMY</span>Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000<s>¥ 0,000</s></div><div class="stars">★★★★★</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000</div><div class="stars">★★★★☆</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000</div><div class="stars">★★★★★</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img"><span class="badge">DUMMY</span>Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000<s>¥ 0,000</s></div><div class="stars">★★★★☆</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000</div><div class="stars">★★★★☆</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000</div><div class="stars">★★★★★</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000<s>¥ 0,000</s></div><div class="stars">★★★★☆</div><div class="add">DUMMY TEXT</div></div>
+      <div class="item"><div class="img">Dummy Image</div><h3>Dummy Text</h3><div class="price">¥ 0,000</div><div class="stars">★★★★★</div><div class="add">DUMMY TEXT</div></div>
+    </div>
+  </section>
+  <section class="banner">
+    <div class="img">Dummy Image</div>
+    <div class="txt"><h2>Dummy Text<br>Dummy Text</h2><p>Dummy Text Dummy Text Dummy Text Dummy Text Dummy Text.</p><span class="btn">DUMMY TEXT</span></div>
+  </section>
+  <footer><div><b>Dummy Text</b><br>Dummy Text Dummy Text</div><div>Dummy Text<br>Dummy Text<br>Dummy Text</div><div>Dummy Text<br>Dummy Text<br>Dummy Text</div><div>Dummy Text<br>Dummy Text<br>Dummy Text</div></footer>
+</div>
+</body>
+</html>
